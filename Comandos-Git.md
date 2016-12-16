@@ -7,10 +7,10 @@ Recomendamos esse [tutorial para iniciantes](https://www.youtube.com/playlist?li
 ## Temário
 
 [Download e Instalação](https://github.com/CaicarasHackerClub/etec-ptcc/wiki/Comandos-Git#download-e-instalação)
-[]()
-[]()
-[]()
-[]()
+[Configuração Global](https://github.com/CaicarasHackerClub/etec-ptcc/wiki/Comandos-Git#configuração-global)
+[Conceitos Básicos](https://github.com/CaicarasHackerClub/etec-ptcc/wiki/Comandos-Git#conceitos)
+[Preparando o repositório local](https://github.com/CaicarasHackerClub/etec-ptcc/wiki/Comandos-Git#preparando-o-repositório-local)
+[Workflow](https://github.com/CaicarasHackerClub/etec-ptcc/wiki/Comandos-Git#workflow)
 []()
 
 ## Download e Instalação
