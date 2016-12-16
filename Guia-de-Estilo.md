@@ -1,4 +1,4 @@
-Antes de realizar qualquer pull request pro repositório central (Upstream) o código deve ser validado para sua padronização. Se não houver bons motivo para não fazê-lo, pull requests não validados serão automaticamente rejeitados. 
+Antes de realizar qualquer pull request pro repositório central (Upstream) o código deverá ser validado para sua padronização. Se não houver bons motivo para não fazê-lo, pull requests não validados serão automaticamente rejeitados. 
 
 Para validação deverão ser usados os seguintes serviços online:
 
