@@ -45,6 +45,12 @@ Esses comandos precisam ser executados **apenas uma vez**, logo após a instala�
 
 **Pull request**: O ato de solicitar a integração do meu código no repositório central **Upstream**. O pull request pode ser aceito ou rejeitado pelo administrador.
 
+**Diretório de trabalho**: O diretório onde estão os arquivos do repositório local.
+
+**Stage**: Tipo uma sala de espera para arquivos que serão commitados.
+
+**Commit**: O estado do projeto em um determinado momento salvo no banco de dados do Git.
+
 ## Preparando o repositório local
 
 Uma vez feito o *fork* do [projeto](https://github.com/CaicarasHackerClub/etec-ptcc), precisamos clonar localmente para poder trabalhar nele:
@@ -95,3 +101,16 @@ O fluxo de trabalho (workflow) é o seguinte:
 
 Os pull requests não são feitos localmente. No seu fork do GitHub, você encontará um botão para isso: "New pull request".
 
+## Informações úteis
+
+Em qualquer momento podemos visualizar o estado do nosso repositório:
+
+    $ git status
+
+Também podemos conhecer o histórico de commits realizados:
+
+    $ git log
+
+Ou as modificações feitas desde o último stage:
+
+    $ git diff
