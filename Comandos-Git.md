@@ -16,7 +16,7 @@ Recomendamos esse [tutorial para iniciantes](https://www.youtube.com/playlist?li
 
 [Workflow](https://github.com/CaicarasHackerClub/etec-ptcc/wiki/Comandos-Git#workflow)
 
-[]()
+[Informações úteis](https://github.com/CaicarasHackerClub/etec-ptcc/wiki/Comandos-Git#informações-úteis)
 
 ## Download e Instalação
 
