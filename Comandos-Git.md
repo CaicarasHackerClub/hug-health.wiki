@@ -24,4 +24,34 @@ Verificamos se *Origin* e *Upstream* tem sido configurados corretamente:
     $ git remote -v
 
 Pronto, o nosso repositório local está preparado para começar a colaborar no projeto. Se configurados corretamente, *Origin* tem o nosso nome de usuário e *Upstream* o da organização (CaicarasHackerClub).
- 
+
+## Workflow
+
+O fluxo de trabalho (workflow) é o seguinte:
+
+- Atualizar o repositório local com as modificações feitas no Upstream.
+- Fazer modificações no repositório local.
+- Fazer o upload pro seu Fork.
+- Solicitar um pull request.
+- Repetir.
+
+#### Atualizar do Upstream
+
+    $ git fetch upstream
+    $ git rebase upstream/master
+
+#### Modificações locais
+
+    Escrever código...
+    $ git add arquivo1 arquivo2 ...
+    $ git commit
+    Escrever código e repetir...
+
+#### Upload pro fork
+
+    $ git push origin master
+
+#### Pull requests
+
+    Os pull requests não são feitos localmente. No seu fork do GitHub, você encontará um botão para isso: "New pull request".
+
