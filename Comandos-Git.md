@@ -4,6 +4,15 @@ Existe muita [informação online](https://www.google.com.br/search?client=ubunt
 
 Recomendamos esse [tutorial para iniciantes](https://www.youtube.com/playlist?list=PLInBAd9OZCzzHBJjLFZzRl6DgUmOeG3H0) no Youtube. 
 
+## Temário
+
+[Download e Instalação](https://github.com/CaicarasHackerClub/etec-ptcc/wiki/Comandos-Git#download-e-instalação)
+[]()
+[]()
+[]()
+[]()
+[]()
+
 ## Download e Instalação
 
 - Instalar no Linux:
