@@ -7,3 +7,17 @@ Para validação deverão ser usados os seguintes serviços online:
 - **JavaScript** (sintaxe): [jshint](http://jshint.com/)
 - **JavaScript** (formato): [jsbeautifier](http://jsbeautifier.org/)
 - **PHP**: [PHP Syntax Check](https://www.piliapp.com/php-syntax-check/)
+
+#### Indentação
+
+#### Aspas
+
+#### Trailing spaces
+
+#### Margem direito
+
+#### Espaçamento
+
+#### Identificadores
+
+
