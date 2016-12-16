@@ -1,3 +1,9 @@
+Esse não pretende ser um tutorial de Git e GitHub. Esse é apenas um ajuda memória.
+
+Existe muita [informação online](https://www.google.com.br/search?client=ubuntu&channel=fs&q=git&ie=utf-8&oe=utf-8&gfe_rd=cr&ei=jAFUWNayAoWq8wfE_bgQ#newwindow=1&channel=fs&q=tutorial+git+para+iniciantes) para aprofundar no estudo do Git.
+
+Recomendamos esse [tutorial para iniciantes](https://www.youtube.com/playlist?list=PLInBAd9OZCzzHBJjLFZzRl6DgUmOeG3H0) no Youtube. 
+
 ## Download e Instalação
 
 - Instalar no Linux:
