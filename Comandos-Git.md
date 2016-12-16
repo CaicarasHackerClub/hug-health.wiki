@@ -13,6 +13,16 @@ Esses comandos precisam ser executados **apenas uma vez**, logo após a instala�
     $ git config --global user.name “João Silva”
     $ git config --global user.email “jsilva@gmail.com”
 
+## Conceitos
+
+**Upstream**: O repositório online principal (e único) do [projeto no GitHub](https://github.com/CaicarasHackerClub/etec-ptcc).
+
+**Fork**: O repositório online pessoal (tantos quanto participantes tem o projeto). É uma cópia do **Upstream**.
+
+**Repositório local**: O repositório **offline**, no computador pessoal de cada participante onde o código é editado. Ele é uma cópia do **Fork**, mas também pode ser sincronizado com o **Upstream**.
+
+**Pull request**: O ato de solicitar a integração do meu código no repositório central **Upstream**. O pull request pode ser aceito ou rejeitado pelo administrador.
+
 ## Preparando o repositório local
 
 Uma vez feito o *fork* do [projeto](https://github.com/CaicarasHackerClub/etec-ptcc), precisamos clonar localmente para poder trabalhar nele:
