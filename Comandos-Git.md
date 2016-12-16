@@ -53,5 +53,5 @@ O fluxo de trabalho (workflow) é o seguinte:
 
 #### Pull requests
 
-    Os pull requests não são feitos localmente. No seu fork do GitHub, você encontará um botão para isso: "New pull request".
+Os pull requests não são feitos localmente. No seu fork do GitHub, você encontará um botão para isso: "New pull request".
 
