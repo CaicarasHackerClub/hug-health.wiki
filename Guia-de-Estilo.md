@@ -1,4 +1,8 @@
-Antes de realizar qualquer pull request pro repositório central (Upstream) o código deverá ser validado para sua padronização. Se não houver bons motivo para não fazê-lo, pull requests não validados serão automaticamente rejeitados. 
+Guias de estilo são necessárias quando o projeto e o time de desenvolvedores começam a crescer. Elas permitem dar consistência, coerência e legibilidade ao código. Se levamos em conta que, o trabalho de desenvolvimento implica passar grande parte do tempo lendo o próprio código ou o código dos colegas, um código escrito com um estilo padronizado facilita a leitura, a revisão e o _debugging_. Códigos com vários estilos diferentes e conflictuantes são como Frankenstains. E monstros não são bonitos, ninguém gosta deles.
+
+#### Validação
+
+Antes de realizar qualquer _pull request_ pro repositório central (_Upstream_) o código deverá ser validado para sua padronização. Se não houver bons motivo para não fazê-lo, _pull requests_ não validados serão automaticamente rejeitados. 
 
 Para validação serão usados os seguintes serviços online:
 
@@ -24,7 +28,7 @@ Para validação serão usados os seguintes serviços online:
 
 * Quando o desenvolvedor usa atalhos de teclado para atingir o final da linha, o curso ficará alguns caracteres à direita do que era esperado.
 
-Todo editor de código moderno tem alguma ferramenta ou plugins que permitem eliminar "trailing whitespaces" automaticamente:
+Todo editor de código moderno tem alguma ferramenta ou _plugins_ que permitem eliminar _"trailing whitespaces"_ automaticamente:
 
 * [Atom](https://atom.io/packages/whitespace)
 * [Sublime Text](https://github.com/SublimeText/TrailingSpaces)
