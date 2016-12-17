@@ -1,4 +1,4 @@
-Guias de estilo são necessárias quando o projeto e o time de desenvolvedores começam a crescer. Elas permitem dar consistência, coerência e legibilidade ao código. Se levamos em conta que, o trabalho de desenvolvimento implica passar grande parte do tempo lendo o próprio código ou o código dos colegas, um código escrito com um estilo padronizado facilita a leitura, a revisão e o _debugging_. Códigos com vários estilos diferentes e conflictuantes são como Frankenstains. E monstros não são bonitos, ninguém gosta deles.
+Guias de estilo são necessárias sempre que o projeto ou o time de desenvolvedores começam a crescer. Elas permitem dar consistência, coerência e legibilidade ao código. Se levamos em conta que, o trabalho de desenvolvimento implica passar grande parte do tempo lendo o próprio código ou o código dos colegas, um código escrito com um estilo padronizado facilita a leitura, a revisão e o _debugging_. Códigos com vários estilos diferentes e conflictuantes são como Frankenstains. E monstros não são bonitos, ninguém gosta deles.
 
 #### Validação
 
