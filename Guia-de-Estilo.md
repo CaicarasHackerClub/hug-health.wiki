@@ -4,20 +4,20 @@ O código deve ser escrito, em primeiro lugar, para seres humanos. Máquinas nã
 
 #### Indentação
 
+Indentação é um dos elementos mais importantes na hora de estruturar o código. Ela ajuda o leitor a acompanhar a lógica implementada de forma mais natural, estabelecendo hierarquias entre blocos de código.
+
 > Indentação de **4 espaços**.
 
-Indentação é um dos elementos mais importantes na hora de estruturar o código. Ele ajuda o leitor a acompanhar a lógica implementada de forma mais natural, estabelecendo hierarquias entre blocos de código.
-
 #### Aspas
+
+Devido que, PHP e JavaScript precisam manipular o código HTML e CSS, misturar o uso dos dois tipos de aspas pode gerar _bugs_ difíceis de serem detectados.
 
 * **HTML e CSS**: aspas duplas.
 * **PHP e Javascript**: aspas simples.
 
         <div class="container"></div>                            // HTML
         $('body').append('<div class="container"></div>');       // JavaScript
-        echo '<div class="container">'. $var . '</div>';         // PHP
-
-Devido que, PHP e JavaScript precisam manipular o código HTML e CSS, misturar o uso dos dois tipos de aspas pode gerar _bugs_ difíceis de serem detectados. 
+        echo '<div class="container">'. $var . '</div>';         // PHP 
  
 #### Trailing whitespaces
 
@@ -39,9 +39,9 @@ Todo editor de código moderno tem alguma ferramenta ou _plugins_ que permitem e
 
 #### Margem direito
 
-> A largura das linhas, dentro do possível, não deveria ultrapassar os **80 caracteres**.
-
 Nem toda tela tem a mesma definição, como tampouco todo editor de texto ou serviço _cloud_. Definir um limite na largura padrão das linhas permite que todo mundo possa visualizar rapidamente o código. Tradicionalmente esse limite tem sido fixado em 80 linhas que é o padrão para um terminal de linha de comandos tipo Unix.
+
+> A largura das linhas, dentro do possível, não deveria ultrapassar os **80 caracteres**.
 
 #### Espaçamento
 
