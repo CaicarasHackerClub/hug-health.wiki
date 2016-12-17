@@ -14,6 +14,8 @@ Para validação serão usados os seguintes serviços online:
 
 #### Indentação
 
+Indentação de **4 espaços**.
+
 #### Aspas
 
 #### Trailing whitespaces
@@ -35,6 +37,8 @@ Todo editor de código moderno tem alguma ferramenta ou _plugins_ que permitem e
 * [Notepad++](https://www.youtube.com/watch?v=TgySl7VLCUQ)
 
 #### Margem direito
+
+A largura das linhas, dentro do possível, não deveria ultrapassar os **80 caracteres**.
 
 #### Espaçamento
 
