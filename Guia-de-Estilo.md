@@ -22,9 +22,9 @@ Para validação serão usados os seguintes serviços online:
 * **PHP e Javascript**: aspas simples.
 
         <div class="container"></div>                            // HTML
-        echo '<div class="container"></div>';                    // PHP
         $('body').append('<div class="container"></div>');       // JavaScript
-
+        echo '<div class="container">'. $var . '</div>';         // PHP
+ 
 #### Trailing whitespaces
 
 *"Trailing whitespaces"* são espaços deixados acidentalmente no final de uma linha de código. Eles atrapalham de diversas formas e toda guia de estilo insiste que eles devem ser eliminados antes de qualquer commit. Alguns exemplos:
