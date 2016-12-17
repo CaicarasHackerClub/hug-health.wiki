@@ -1,17 +1,5 @@
 Guias de estilo são necessárias sempre que o projeto ou o time de desenvolvedores começam a crescer. Elas permitem dar consistência, coerência e legibilidade ao código. Se levamos em conta que, o trabalho de desenvolvimento implica passar grande parte do tempo lendo o próprio código ou o código dos colegas, um código escrito com um estilo padronizado facilita a leitura, a revisão e o _debugging_. Códigos com vários estilos diferentes e conflictuantes são como Frankenstains. E monstros não são bonitos, ninguém gosta deles.
 
-#### Validação
-
-Antes de realizar qualquer _pull request_ pro repositório central (_Upstream_) o código deverá ser validado para sua padronização. Se não houver bons motivo para não fazê-lo, _pull requests_ não validados serão automaticamente rejeitados. 
-
-Para validação serão usados os seguintes serviços online:
-
-- **HTML**: [HTML Formatter](http://www.cleancss.com/html-beautify/)
-- **CSS**: [CSS Beautifier](http://www.cleancss.com/css-beautify/)
-- **JavaScript** (sintaxe): [jshint](http://jshint.com/)
-- **JavaScript** (formato): [jsbeautifier](http://jsbeautifier.org/)
-- **PHP**: [PHP Syntax Check](https://www.piliapp.com/php-syntax-check/)
-
 #### Indentação
 
 > Indentação de **4 espaços**.
@@ -67,4 +55,13 @@ Identificadores são nomes de variáveis, constantes, classes, objetos, métodos
 
         Pessoa, ProfSaude, ProcPrimeirosAuxilios
 
+#### Validação
+
+Existem _plugins_, ferramentas de linha de comandos e serviços online que ajudam a validar o código. Alguns serviços online que podem ser usados:
+
+- **HTML**: [HTML Formatter](http://www.cleancss.com/html-beautify/)
+- **CSS**: [CSS Beautifier](http://www.cleancss.com/css-beautify/)
+- **JavaScript** (sintaxe): [jshint](http://jshint.com/)
+- **JavaScript** (formato): [jsbeautifier](http://jsbeautifier.org/)
+- **PHP**: [PHP Syntax Check](https://www.piliapp.com/php-syntax-check/)
 
