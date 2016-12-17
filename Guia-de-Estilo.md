@@ -16,10 +16,12 @@ Indentação é um dos elementos mais importantes na hora de estruturar o códig
         <div class="container"></div>                            // HTML
         $('body').append('<div class="container"></div>');       // JavaScript
         echo '<div class="container">'. $var . '</div>';         // PHP
+
+Devido que, PHP e JavaScript precisam manipular o código HTML e CSS, misturar o uso dos dois tipos de aspas pode gerar _bugs_ difíceis de serem detectados. 
  
 #### Trailing whitespaces
 
-*"Trailing whitespaces"* são espaços deixados acidentalmente no final de uma linha de código. Eles atrapalham de diversas formas e toda guia de estilo insiste que eles devem ser eliminados antes de qualquer commit. Alguns exemplos:
+*"Trailing whitespaces"* são espaços deixados acidentalmente no final de uma linha de código. Eles atrapalham de diversas formas e toda guia de estilo insiste que eles devem ser eliminados antes de qualquer _commit_. Alguns exemplos:
 
 * Ferramentas como *diff* -que serve para detectar modificações entre duas versões de um mesmo arquivo- podem detectar esses caracteres a mais como mudanças e dificultar a revisão do código.
 
