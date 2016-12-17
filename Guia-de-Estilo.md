@@ -48,7 +48,7 @@ Identificadores são nomes de variáveis, constantes, classes, objetos, métodos
 
 * Constantes: _upercase_ e _underline_ para separar palavras.
 
-        MAX, COUNT_5, PASSW
+        MAX, COUNT5, PASSW_ROOT
 
 * Variáveis, objetos, métodos e atributos: _camelcase_ começando com minúsculas.
 
