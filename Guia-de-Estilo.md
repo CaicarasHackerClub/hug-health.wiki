@@ -1,8 +1,12 @@
-Guias de estilo são necessárias sempre que o projeto ou o time de desenvolvedores começam a crescer. Elas permitem dar consistência, coerência e legibilidade ao código. Se levamos em conta que, o trabalho de desenvolvimento implica passar grande parte do tempo lendo o próprio código ou o código dos colegas, um código escrito com um estilo padronizado facilita a leitura, a revisão e o _debugging_. Códigos com vários estilos diferentes e conflictuantes são como Frankenstains. E monstros não são bonitos, ninguém gosta deles.
+Guias de estilo são necessárias sempre que o projeto ou o time de desenvolvedores começam a crescer. Elas permitem dar consistência, coerência e legibilidade ao código. Se levamos em conta que, o trabalho de desenvolvimento implica passar grande parte do tempo lendo o próprio código ou o código dos colegas, um código escrito com um estilo padronizado facilita a leitura, a revisão e o _debugging_. Códigos com vários estilos diferentes e conflituantes são como Frankenstains. E monstros não são bonitos, ninguém gosta deles.
+
+O código deve ser escrito, em primeiro lugar, para seres humanos. Máquinas não leem código, elas só sabem de 0 e 1.
 
 #### Indentação
 
 > Indentação de **4 espaços**.
+
+Indentação é um dos elementos mais importantes na hora de estruturar o código. Ele ajuda o leitor a acompanhar a lógica implementada de forma mais natural, estabelecendo hierarquias entre blocos de código.
 
 #### Aspas
 
@@ -38,6 +42,18 @@ Todo editor de código moderno tem alguma ferramenta ou _plugins_ que permitem e
 Nem toda tela tem a mesma definição, como tampouco todo editor de texto ou serviço _cloud_. Definir um limite na largura padrão das linhas permite que todo mundo possa visualizar rapidamente o código. Tradicionalmente esse limite tem sido fixado em 80 linhas que é o padrão para um terminal de linha de comandos tipo Unix.
 
 #### Espaçamento
+
+Ainda que seja mais econômico na hora de se escrever e ocupe menos espaço na tela do computador, linhas como a que segue não facilitam a leitura, sobre tudo para quem não a escreveu:
+
+    $ins='INSERT INTO access(userId,ip) VALUES('.$_SESSION['userId'].',"'.$_SERVER['REMOTE_ADDR'].'");';
+
+Sempre é preferível:
+
+    $ins = 'INSERT INTO access(userId, ip) VALUES('
+        . $_SESSION['usuarioId'] . ', "'
+        . $_SERVER['REMOTE_ADDR'] . '");';
+
+O espaçamento e a indentação facilitam a leitura, a revisão, a detecção de erros e a correta interpretação do código.
 
 #### Identificadores
 
