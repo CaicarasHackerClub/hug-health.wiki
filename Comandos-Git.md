@@ -4,7 +4,7 @@ Existe muita [informação online](https://www.google.com.br/search?client=ubunt
 
 Recomendamos esse [tutorial para iniciantes](https://www.youtube.com/playlist?list=PLInBAd9OZCzzHBJjLFZzRl6DgUmOeG3H0) no Youtube. 
 
-Se vai experimentar com o Git, parabéns! Crie um repositório de teste, **não faça no repositório do projeto!**.
+Se vai experimentar com o Git, parabéns! Crie um repositório de teste, **não faça no repositório do projeto!**
 
 ## Temário
 
