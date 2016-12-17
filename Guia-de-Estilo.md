@@ -38,10 +38,24 @@ Todo editor de código moderno tem alguma ferramenta ou _plugins_ que permitem e
 
 #### Margem direito
 
-A largura das linhas, dentro do possível, não deveria ultrapassar os **80 caracteres**.
+> A largura das linhas, dentro do possível, não deveria ultrapassar os **80 caracteres**.
 
 #### Espaçamento
 
 #### Identificadores
+
+Identificadores são nomes de variáveis, constantes, classes, objetos, métodos e atributos. É importante atribuir nomes significativos aos identificadores, quem não escreveu o código deve poder interpretar o que esse valor significa.
+
+* Constantes: _upercase_ e _underline_ para separar palavras.
+
+        MAX, COUNT_5, PASSW
+
+* Variáveis, objetos, métodos e atributos: _camelcase_ começando com minúsculas.
+
+        primeiroNome, numAgencia, maxValorPermitido
+
+* Classes: _camelcase_ começando com maiúsculas.
+
+        Pessoa, ProfSaude, ProcPrimeirosAuxilios
 
 
