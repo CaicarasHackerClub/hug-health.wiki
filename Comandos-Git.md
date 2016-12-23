@@ -41,7 +41,7 @@ Esses comandos precisam ser executados **apenas uma vez**, logo após a instala�
 
 **Upstream**: O repositório online principal (e único) do [projeto no GitHub](https://github.com/CaicarasHackerClub/etec-ptcc).
 
-**Fork**: O repositório online pessoal (tantos quanto participantes tem o projeto). É uma cópia do **Upstream**.
+**Fork**: O repositório online pessoal (tantos quanto participantes tem o projeto). É uma cópia do **Upstream**. O Git identifica ele como **Origin**.
 
 **Repositório local**: O repositório **offline**, no computador pessoal de cada participante onde o código é editado. Ele é uma cópia do **Fork**, mas também pode ser sincronizado com o **Upstream**.
 
