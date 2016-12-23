@@ -26,7 +26,7 @@ Se vai experimentar com o Git, parabéns! Crie um repositório de teste, **não 
 
         $ sudo apt install git
 
-- Instalar no Windows: [Git for Windows](http://msysgit.github.com)
+- Instalar no Windows: [Git for Windows](http://msysgit.github.com) (se vira, mano)
 
 ## Configuração Global
 
