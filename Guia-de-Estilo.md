@@ -1,12 +1,21 @@
 Guias de estilo são necessárias sempre que o projeto ou o time de desenvolvedores começam a crescer. Elas permitem dar consistência, coerência e legibilidade ao código. Se levamos em conta que, o trabalho de desenvolvimento implica passar grande parte do tempo lendo o próprio código ou o código dos colegas, um código escrito com um estilo padronizado facilita a leitura, a revisão e o _debugging_. Códigos com vários estilos diferentes e conflituantes são como Frankenstains. E monstros não são bonitos, ninguém gosta deles.
 
-O código deve ser escrito, em primeiro lugar, para seres humanos. Máquinas não leem código, elas só sabem de 0 e 1.
+O código deve ser escrito, em primeiro lugar, para seres humanos. Máquinas não leem código, elas só querem saber de bits (0 e 1).
 
 #### Indentação
 
 Indentação é um dos elementos mais importantes na hora de estruturar o código. Ela ajuda o leitor a acompanhar a lógica implementada de forma mais natural, estabelecendo hierarquias entre blocos de código.
 
 > Indentação de **4 espaços**.
+
+    <html>
+        <head>
+            <title>Title</title>
+        </head>
+        <body>
+            <div class="main"></div>
+        </body>
+    </html>
 
 #### Aspas
 
@@ -17,17 +26,19 @@ Devido que, PHP e JavaScript precisam manipular o código HTML e CSS, misturar o
 
         <div class="container"></div>                            // HTML
         $('body').append('<div class="container"></div>');       // JavaScript
-        echo '<div class="container">'. $var . '</div>';         // PHP 
+        echo '<div class="container">' . $var . '</div>';        // PHP 
+
+A alternativa contrária também é válida, só que a maioria dos _plugins_ de autocompletado de IDEs e editores de código, por padrão usarão aspas duplas pros atributos das tags HTML. Isso implicaria ter que reconfigurar esses _plugins_. Mas, o importante é manter um estilo igual para o projeto todo.
  
 #### Trailing whitespaces
 
-*"Trailing whitespaces"* são espaços deixados acidentalmente no final de uma linha de código. Eles atrapalham de diversas formas e toda guia de estilo insiste que eles devem ser eliminados antes de qualquer _commit_. Alguns exemplos:
+_"Trailing whitespaces"_ são espaços deixados acidentalmente no final de uma linha de código. Eles atrapalham de diversas formas e toda guia de estilo insiste que eles devem ser eliminados antes de qualquer _commit_. Alguns exemplos:
 
-* Ferramentas como *diff* -que serve para detectar modificações entre duas versões de um mesmo arquivo- podem detectar esses caracteres a mais como mudanças e dificultar a revisão do código.
+* Ferramentas como o _diff_ do _Git_ -que serve para detectar modificações entre duas versões de um mesmo arquivo- podem detectar esses caracteres a mais como mudanças e dificultar a revisão do código.
 
 * Esses caracteres a mais são bytes a mais ocupando espaço no HD e na memória.
 
-* Parsers e compiladores têm trabalho extra inecessário.
+* _Parsers_ e compiladores têm trabalho extra inecessário.
 
 * Quando o desenvolvedor usa atalhos de teclado para atingir o final da linha, o curso ficará alguns caracteres à direita do que era esperado.
 
@@ -75,7 +86,7 @@ Identificadores são nomes de variáveis, constantes, classes, objetos, métodos
 
 #### Validação
 
-Existem _plugins_, ferramentas de linha de comandos e serviços online que ajudam a validar o código. Alguns serviços online que podem ser usados:
+Existem _plugins_, ferramentas de linha de comandos e serviços online que ajudam a validar o código. Alguns serviços online que podem ser usados. É boa prática validar o código antes de fazer um _commit_, isso ajuda a detectar _bugs_ desapercebidos e diminui a chance do _pull request_ ser rejeitado:
 
 - **HTML**: [HTML Formatter](http://www.cleancss.com/html-beautify/)
 - **CSS**: [CSS Beautifier](http://www.cleancss.com/css-beautify/)
