@@ -40,7 +40,7 @@ _"Trailing whitespaces"_ são espaços deixados acidentalmente no final de uma l
 
 * _Parsers_ e compiladores têm trabalho extra inecessário.
 
-* Quando o desenvolvedor usa atalhos de teclado para atingir o final da linha, o curso ficará alguns caracteres à direita do que era esperado.
+* Quando o desenvolvedor usa atalhos de teclado para atingir o final da linha, o cursor ficará alguns caracteres à direita do que era esperado.
 
 Todo editor de código moderno tem alguma ferramenta ou _plugins_ que permitem eliminar _"trailing whitespaces"_ automaticamente:
 
