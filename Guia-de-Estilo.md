@@ -50,7 +50,7 @@ Todo editor de código moderno tem alguma ferramenta ou _plugins_ que permitem e
 
 #### Margem direito
 
-Nem toda tela tem a mesma definição, como tampouco todo editor de texto ou serviço _cloud_. Definir um limite na largura padrão das linhas permite que todo mundo possa visualizar rapidamente o código. Tradicionalmente esse limite tem sido fixado em 80 linhas que é o padrão para um terminal de linha de comandos tipo Unix.
+Nem toda tela tem a mesma definição, como tampouco todo editor de texto ou serviço _cloud_. Definir um limite na largura padrão das linhas permite que todo mundo possa visualizar rapidamente o código. Tradicionalmente esse limite tem sido fixado em 80 colunas que é o padrão para um terminal de linha de comandos tipo Unix.
 
 > A largura das linhas, dentro do possível, não deveria ultrapassar os **80 caracteres**.
 
