@@ -5,7 +5,7 @@
 ```bash
 $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 $ sudo apt-get install -y build-essential
-$ sudo apt install nodejs npm
+$ sudo apt install nodejs
 $ sudo npm update -g npm
 $ sudo npm install -g grunt-cli
 ```
