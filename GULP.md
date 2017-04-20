@@ -1,13 +1,13 @@
 # GULP - Automatização de tarefas
 
-## Instalar nodeJS e Grunt
+## Instalar nodeJS e Gulp
 
 ```bash
 $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 $ sudo apt-get install -y build-essential
 $ sudo apt install nodejs
 $ sudo npm update -g npm
-$ sudo npm install -g grunt-cli
+$ sudo npm install -g gulp-cli
 ```
 
 ## Instalar dependências e dar permissões
