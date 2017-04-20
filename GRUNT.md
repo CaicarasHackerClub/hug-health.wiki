@@ -27,7 +27,7 @@ $ gulp front
 $ gulp back
 ```
 
-* Corrigir automaticamente alguns deles
+* Corrigir automaticamente alguns deles (no backend por enquanto)
 
 ```bash
 $ ./fixer.sh
