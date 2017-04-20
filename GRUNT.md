@@ -1,0 +1,36 @@
+# GULP - Automatização de tarefas
+
+## Instalar nodeJS e Grunt
+
+```bash
+$ sudo apt install nodejs npm
+$ sudo npm update -g npm
+$ sudo npm install -g grunt-cli
+```
+
+## Instalar dependências e dar permissões
+
+> Dentro da pasta raiz do projeto `hug-health`
+
+```bash
+$ npm install --save-dev
+$ chmod a+x fixer.sh
+```
+# Uso
+
+> Dentro da pasta raiz do projeto `hug-health`
+
+* Visualizar erros de formatação
+
+```bash
+$ gulp front
+$ gulp back
+```
+
+* Corrigir automaticamente alguns deles
+
+```bash
+$ ./fixer.sh
+```
+
+* Verificar erros novamente e corrigir manualmente os que não foram corrigidos no procedimentos prévio
