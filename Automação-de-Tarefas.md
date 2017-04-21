@@ -1,4 +1,4 @@
-# GULP - Automatização de tarefas
+# GULP
 
 ## Instalar nodeJS e Gulp
 
@@ -20,7 +20,7 @@ $ sudo pear install PHP_CodeSniffer
 $ npm install --save-dev
 $ chmod a+x fixer.sh
 ```
-# Uso
+## Uso
 
 > Dentro da pasta raiz do projeto `hug-health`
 
@@ -38,3 +38,9 @@ $ ./fixer.sh
 ```
 
 * Verificar erros novamente e corrigir manualmente os que não foram corrigidos no procedimentos prévio
+
+# EditorConfig
+
+* Instalar o plugin adequado para o editor de texto preferido:
+
+[EditorConfig](http://editorconfig.org/)
