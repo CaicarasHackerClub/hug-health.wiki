@@ -15,6 +15,8 @@ $ sudo npm install -g gulp-cli
 > Dentro da pasta raiz do projeto `hug-health`
 
 ```bash
+$ sudo apt install php-pear
+$ sudo pear install PHP_CodeSniffer
 $ npm install --save-dev
 $ chmod a+x fixer.sh
 ```
