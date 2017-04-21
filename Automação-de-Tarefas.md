@@ -41,6 +41,4 @@ $ ./fixer.sh
 
 # EditorConfig
 
-* Instalar o plugin adequado para o editor de texto preferido:
-
-[EditorConfig](http://editorconfig.org/)
+* Instalar o plugin adequado para o editor de texto preferido: [EditorConfig](http://editorconfig.org/)
