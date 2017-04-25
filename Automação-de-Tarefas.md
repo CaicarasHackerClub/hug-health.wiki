@@ -1,25 +1,12 @@
-# NodeJS e Yarn
+# NodeJS, Yarn, PHP-CS-FIXER
 
 ## Instalar
 
 ```bash
-$ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
-$ sudo apt-get install -y build-essential
-$ sudo apt install nodejs
-$ sudo npm update -g npm
-$ sudo npm install -g yarn
+$ chmod a+x install.sh
+$ ./install.sh
 ```
 
-## Instalar dependências e dar permissões
-
-> Dentro da pasta raiz do projeto `hug-health`
-
-```bash
-$ sudo apt install php-pear
-$ sudo pear install PHP_CodeSniffer
-$ yarn install
-$ chmod a+x fixer.sh
-```
 ## Uso
 
 > Dentro da pasta raiz do projeto `hug-health`
