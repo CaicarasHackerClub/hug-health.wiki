@@ -1,13 +1,13 @@
-# GULP
+# NodeJS e Yarn
 
-## Instalar nodeJS e Gulp
+## Instalar
 
 ```bash
 $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 $ sudo apt-get install -y build-essential
 $ sudo apt install nodejs
 $ sudo npm update -g npm
-$ sudo npm install -g gulp-cli
+$ sudo npm install -g yarn
 ```
 
 ## Instalar dependências e dar permissões
@@ -17,7 +17,7 @@ $ sudo npm install -g gulp-cli
 ```bash
 $ sudo apt install php-pear
 $ sudo pear install PHP_CodeSniffer
-$ npm install --save-dev
+$ yarn install
 $ chmod a+x fixer.sh
 ```
 ## Uso
@@ -27,14 +27,15 @@ $ chmod a+x fixer.sh
 * Visualizar erros de formatação
 
 ```bash
-$ gulp front
-$ gulp back
+$ yarn run css
+$ yarn run js
+$ yarn run php
 ```
 
 * Corrigir automaticamente alguns deles (no backend por enquanto)
 
 ```bash
-$ ./fixer.sh
+$ yarn run fixer
 ```
 
 * Verificar erros novamente e corrigir manualmente os que não foram corrigidos no procedimentos prévio
