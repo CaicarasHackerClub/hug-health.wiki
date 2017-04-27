@@ -14,15 +14,15 @@ $ ./install.sh
 * Visualizar erros de formatação
 
 ```bash
-$ yarn run css
-$ yarn run js
-$ yarn run php
+$ yarn css
+$ yarn js
+$ yarn php
 ```
 
 * Corrigir automaticamente alguns deles (no backend por enquanto)
 
 ```bash
-$ yarn run fixer
+$ yarn fixer
 ```
 
 * Verificar erros novamente e corrigir manualmente os que não foram corrigidos no procedimentos prévio
